@@ -50,3 +50,9 @@ Depois, mostra o vetor de entrada, ordena e mostra o vetor ordenado, o tempo de 
   - Counting sort: cada escrita de valor de volta no vetor conta 1.
 - **Tempo:** medido com `timespec_get` (alta resolução), iniciado antes e
   encerrado logo depois da ordenação. O resultado sai em milissegundos.
+
+## Execução online
+
+O código também pode ser executado direto no navegador, sem instalar compilador, pelo OnlineGDB:
+
+[Executar o código no OnlineGDB](https://onlinegdb.com/Ot1acW34x)
